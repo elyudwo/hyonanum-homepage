@@ -373,8 +373,8 @@ figcaption{margin-top:14px;font-size:13.5px;color:var(--faint);display:flex;just
   background:#fff;border:1px solid var(--line);border-radius:var(--radius);
   display:grid;grid-template-columns:1fr 1fr;padding:14px 48px;
 }
-.s-row{display:grid;grid-template-columns:86px 1fr;gap:20px;padding:24px 0;align-items:start}
-.s-row:nth-child(-n+6){border-bottom:1px solid var(--line)}
+.s-row{display:grid;grid-template-columns:112px 1fr;gap:20px;padding:24px 0;align-items:start}
+.s-row:nth-child(-n+8){border-bottom:1px solid var(--line)}
 .s-row:nth-child(odd){padding-right:44px}
 .s-row:nth-child(even){padding-left:44px;border-left:1px solid var(--line)}
 .s-row time{
@@ -629,7 +629,8 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
   .schedule{grid-template-columns:1fr;padding:8px 32px}
   .s-row:nth-child(odd){padding-right:0}
   .s-row:nth-child(even){padding-left:0;border-left:0}
-  .s-row{border-bottom:1px solid var(--line)}
+  .s-row{border-bottom:1px solid var(--line);grid-template-columns:102px 1fr;gap:14px}
+  .s-row time{font-size:13.5px}
   .s-row:last-child{border-bottom:0}
   .cost-points{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr 1fr;gap:36px 24px}
@@ -1039,7 +1040,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
           <ul class="spec">
             <li><span>송영 차량으로 댁 앞까지 모셔다드립니다. 송영 가능 지역은 연수구·남동구·미추홀구입니다</span></li>
             <li><span>인지활동·신체활동·여가 프로그램 운영</span></li>
-            <li><span>센터 주방에서 직접 조리한 아침·점심·저녁 식사와 간식 제공. 식사 1끼 3,000원, 간식 500원(비급여)이며, 아침·저녁 식사 이용 여부는 상담 시 안내해 드립니다</span></li>
+            <li><span>센터 주방에서 직접 조리한 아침·점심·저녁 식사와 간식 제공. 점심은 기본으로 제공되고, 아침·저녁 식사는 희망하시는 분만 이용하실 수 있습니다. 식사 1끼 3,000원, 간식 500원(비급여)입니다</span></li>
           </ul>
         </div>
         <aside class="panel-side">
@@ -1105,13 +1106,14 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
         <div class="tridash" aria-hidden="true"><i></i><i></i><i></i></div>
       </div>
       <div class="schedule">
-        <div class="s-row"><time class="num">07:00</time><div><h3>등원 시작과 아침 식사</h3><p>오전 7시부터 등원 가능합니다. 일찍 오시는 어르신께는 아침 식사도 차려 드립니다. 송영 차량으로 모셔오거나 보호자분과 함께 오시며, 송영 가능 지역은 연수구·남동구·미추홀구입니다.</p></div></div>
+        <div class="s-row"><time class="num">07:00</time><div><h3>등원 시작과 아침 식사 (희망자)</h3><p>오전 7시부터 등원 가능합니다. 아침 식사는 희망하시는 분께 차려 드립니다. 송영 차량으로 모셔오거나 보호자분과 함께 오시며, 송영 가능 지역은 연수구·남동구·미추홀구입니다.</p></div></div>
         <div class="s-row"><time class="num">09:30</time><div><h3>건강 체크와 체조</h3><p>혈압과 컨디션을 확인하고 가벼운 체조를 합니다.</p></div></div>
         <div class="s-row"><time class="num">10:30</time><div><h3>인지·미술·음악 프로그램</h3><p>기억력과 집중력을 쓰는 인지활동과 미술, 음악 프로그램이 요일별로 이어집니다.</p></div></div>
-        <div class="s-row"><time class="num">12:00</time><div><h3>점심 식사</h3><p>외부 업체 도시락이 아니라 센터 주방에서 직접 조리한 식사를, 식당에서 다른 어르신들과 함께 드십니다.</p></div></div>
-        <div class="s-row"><time class="num">13:30</time><div><h3>휴식</h3><p>낮잠과 휴식 시간입니다.</p></div></div>
-        <div class="s-row"><time class="num">14:30</time><div><h3>실버체조·신체활동</h3><p>근력과 균형 감각 유지를 위한 실버체조와 신체활동을 합니다.</p></div></div>
-        <div class="s-row"><time class="num">16:00</time><div><h3>간식과 여가 시간</h3><p>간식 후 효나눔 영화관, 풍선아트·웃음치료 등 요일별 여가 활동을 하십니다.</p></div></div>
+        <div class="s-row"><time class="num">12:00</time><div><h3>점심 식사 (기본)</h3><p>외부 업체 도시락이 아니라 센터 주방에서 직접 조리한 식사를, 식당에서 다른 어르신들과 함께 드십니다.</p></div></div>
+        <div class="s-row"><time class="num">12:30–14:00</time><div><h3>낮잠·휴식·개별활동</h3><p>낮잠을 주무시거나 쉬시며, 개별활동을 하십니다.</p></div></div>
+        <div class="s-row"><time class="num">14:00</time><div><h3>오후 간식</h3><p>오후 간식을 드십니다.</p></div></div>
+        <div class="s-row"><time class="num">14:30</time><div><h3>오후 프로그램</h3><p>근력과 균형 감각 유지를 위한 실버체조·신체활동과 효나눔 영화관, 풍선아트·웃음치료 등 요일별 프로그램을 합니다.</p></div></div>
+        <div class="s-row"><time class="num">16:30</time><div><h3>저녁 식사 (희망자)</h3><p>저녁 식사는 희망하시는 분만 이용하시며, 센터 주방에서 직접 조리해 드립니다.</p></div></div>
         <div class="s-row"><time class="num">17:00</time><div><h3>귀가</h3><p>이용 시간에 맞춰 송영 차량으로 댁까지 모셔다드립니다. 센터 운영시간은 월~토 07:00–18:00입니다.</p></div></div>
       </div>
       <p class="note">위 시간표는 하루의 흐름을 보여주는 예시이며, 프로그램은 요일과 어르신 상태에 따라 조정될 수 있습니다.</p>
@@ -1148,7 +1150,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
             <button type="button" class="rate-btn" data-rate="0" data-rate-label="기초생활수급자 0%" aria-pressed="false"><small>기초생활수급자</small><b class="num">0%</b></button>
           </div>
           <p class="amount"><span id="costAmount" class="num">178,920</span><small> 원 / 월</small></p>
-          <p class="basis">2026년 기준 · 장기요양 <span id="costGradeLabel">3등급</span> · 하루 8시간 이상~10시간 미만 · <span id="costDaysLabel">평일 20일</span> 이용 · <span id="costRateLabel">일반 15%</span><br>식사·간식비는 비급여로 별도입니다: 아래 계산은 점심 1끼(3,000원)+간식 1회(500원) 기준이며, 아침·저녁 식사를 이용하시면 식사비가 더해집니다. 아침·저녁 식사 이용 여부는 상담 시 안내해 드립니다. 점심·간식 기준 월 <span id="mealAmount" class="num">70,000</span>원, 합계 월 <span id="totalAmount" class="num">248,920</span>원</p>
+          <p class="basis">2026년 기준 · 장기요양 <span id="costGradeLabel">3등급</span> · 하루 8시간 이상~10시간 미만 · <span id="costDaysLabel">평일 20일</span> 이용 · <span id="costRateLabel">일반 15%</span><br>식사·간식비는 비급여로 별도입니다: 아래 계산은 점심 1끼(3,000원)+간식 1회(500원) 기준이며, 점심은 기본으로 제공되며, 아침·저녁 식사는 희망하시는 분만 이용하시고 이용 시 식사비가 더해집니다. 점심·간식 기준 월 <span id="mealAmount" class="num">70,000</span>원, 합계 월 <span id="totalAmount" class="num">248,920</span>원</p>
           <div class="slider-box">
             <label for="daysRange">한 달 이용 일수 <output id="daysOut" for="daysRange">20일</output></label>
             <input type="range" id="daysRange" min="5" max="26" step="1" value="20" aria-describedby="costNote" />
@@ -1168,7 +1170,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
         <div class="point">
           <span class="p-tag">비급여</span>
           <h3>비급여 항목은 계약 전에 안내합니다</h3>
-          <p>아침·점심·저녁 식사와 간식을 제공합니다. 식사 1끼 3,000원, 간식 500원이며 비급여라 경감 대상과 기초생활수급자도 별도로 부담합니다. 아침·저녁 식사 이용 여부를 포함한 항목과 금액은 계약 전에 서면으로 안내드립니다.</p>
+          <p>아침·점심·저녁 식사와 간식을 제공합니다. 점심은 기본으로 제공되고, 아침·저녁 식사는 희망하시는 분만 이용하실 수 있습니다. 식사 1끼 3,000원, 간식 500원이며 비급여라 경감 대상과 기초생활수급자도 별도로 부담합니다. 항목과 금액은 계약 전에 서면으로 안내드립니다.</p>
         </div>
         <div class="point">
           <span class="p-tag">등급이 없는 경우</span>
@@ -1359,7 +1361,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
           </details>
           <details>
             <summary>비용은 한 달에 얼마나 드나요?</summary>
-            <p>본인부담률은 소득 수준에 따라 다릅니다. 일반은 15%, 경감 대상은 9% 또는 6%이며, 기초생활수급자는 급여비용 본인부담이 없습니다. 비용안내에서 등급과 본인부담률, 이용 일수를 선택해 예상 금액을 확인하실 수 있습니다. 예를 들어 3등급 어르신이 하루 8시간 이상~10시간 미만, 평일 20일 주야간보호를 이용하시면 월 본인부담금은 일반 178,920원, 9% 약 107,352원, 6% 약 71,568원, 기초생활수급자 0원입니다. 식사 1끼 3,000원과 간식 500원은 비급여라 어느 경우에도 별도이며, 점심 1끼와 간식 1회 기준으로 월 70,000원이 더해집니다. 아침·저녁 식사도 제공하며, 이용하시면 식사비가 더해집니다. 등급과 이용 일수, 본인부담률 해당 여부에 따라 달라지므로 상담 시 계산해 드립니다.</p>
+            <p>본인부담률은 소득 수준에 따라 다릅니다. 일반은 15%, 경감 대상은 9% 또는 6%이며, 기초생활수급자는 급여비용 본인부담이 없습니다. 비용안내에서 등급과 본인부담률, 이용 일수를 선택해 예상 금액을 확인하실 수 있습니다. 예를 들어 3등급 어르신이 하루 8시간 이상~10시간 미만, 평일 20일 주야간보호를 이용하시면 월 본인부담금은 일반 178,920원, 9% 약 107,352원, 6% 약 71,568원, 기초생활수급자 0원입니다. 식사 1끼 3,000원과 간식 500원은 비급여라 어느 경우에도 별도이며, 점심 1끼와 간식 1회 기준으로 월 70,000원이 더해집니다. 점심은 기본으로 제공되며, 아침·저녁 식사는 희망하시는 분만 이용하시고 이용 시 식사비가 더해집니다. 등급과 이용 일수, 본인부담률 해당 여부에 따라 달라지므로 상담 시 계산해 드립니다.</p>
           </details>
           <details>
             <summary>송영(차량 운행)은 어디까지 가능한가요?</summary>
