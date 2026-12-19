@@ -152,6 +152,8 @@ table.cost .grade-name{font-weight:800;white-space:nowrap}
 .hero h1 .c-sage{color:var(--sage-deep)}
 .hero-sub{margin-top:26px;color:var(--sub);font-size:18px;max-width:520px}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.hero-rep{margin-top:18px;font-size:16px;font-weight:700;color:var(--sub)}
+.hero-rep a{color:var(--ink);font-weight:800;font-size:19px;letter-spacing:-.01em;text-decoration:underline;text-decoration-color:var(--peach);text-decoration-thickness:2px;text-underline-offset:4px}
 figure{margin:0}
 .photo-frame{
   position:relative;border-radius:var(--radius);overflow:hidden;
@@ -383,7 +385,7 @@ figcaption{margin-top:14px;font-size:13.5px;color:var(--faint);display:flex;just
 .note{margin-top:26px;color:var(--faint);font-size:14.5px;text-align:center}
 
 /* cost */
-.cost-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:stretch}
+.cost-grid{display:grid;grid-template-columns:minmax(0,820px);justify-content:center;gap:28px;align-items:stretch}
 .cost-card{min-width:0}
 .cost-card .basis,.cost-note{overflow-wrap:anywhere}
 .cost-card{border:1px solid var(--line);border-radius:var(--radius);padding:46px;background:#fff}
@@ -528,6 +530,8 @@ table.cost td small{display:block;color:var(--faint);font-size:13.5px;font-weigh
 .info-list dd small{display:block;color:var(--sub);font-size:14.5px;margin-top:3px;font-weight:500}
 .info-list .tel-label{display:block;font-size:13.5px;font-weight:800;color:var(--peach-deep);margin-bottom:2px}
 .info-list .tel{font-weight:800;font-size:23px;color:var(--sage-deep);letter-spacing:-.01em}
+.info-list .rep-line{display:block;margin-top:10px;font-size:15px;font-weight:800;color:var(--sub)}
+.info-list .rep-tel{font-weight:800;font-size:20px;color:var(--ink);letter-spacing:-.01em;margin-left:6px}
 .info-list dd small a{font-weight:800;color:var(--sage-deep);font-size:16px}
 .faq{display:grid;gap:14px}
 .faq details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:0 28px}
@@ -558,7 +562,8 @@ table.cost td small{display:block;color:var(--faint);font-size:13.5px;font-weigh
 .cta-contact{position:relative;z-index:1}
 .cta-contact small{display:block;font-size:13px;letter-spacing:.14em;color:#cfe3cc;font-weight:800;margin-bottom:10px}
 .cta-contact .big-tel{font-size:clamp(36px,4.6vw,52px);font-weight:800;color:#fff;letter-spacing:-.02em;line-height:1.2;display:inline-block}
-.cta-contact .sub-tel{display:block;margin-top:14px;color:#dcebda;font-size:16.5px;font-weight:700}
+.cta-contact .sub-tel{display:inline-block;margin-top:16px;color:#fff;font-size:19px;font-weight:800;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);border-radius:99px;padding:9px 20px}
+.cta-contact .sub-tel .num{font-size:21px;letter-spacing:-.01em}
 .cta-contact .cta-meta{margin-top:16px;color:#dcebda;font-size:15px}
 .cta-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .btn-white{background:#fff;color:var(--sage-deep)}
@@ -829,6 +834,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
             <a class="btn btn-peach" href="tel:010-4702-5438">원장 직접 상담 <span class="num">010-4702-5438</span></a>
             <a class="btn btn-line" href="#cost">비용 먼저 보기</a>
           </div>
+          <p class="hero-rep">센터 대표번호 <a class="num" href="tel:032-818-5438">032-818-5438</a></p>
         </div>
         <figure class="hero-photo hero-carousel" id="heroCarousel" aria-roledescription="캐러셀" aria-label="효나눔 센터 활동 사진">
           <div class="photo-frame has-photo hero-viewport" id="heroViewport">
@@ -1146,29 +1152,6 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
           </div>
         </div>
 
-        <div class="cost-card">
-          <h3>등급별 본인부담금, 전 등급</h3>
-          <p class="cap">2026년 1월 1일 시행 장기요양급여비용 기준입니다. 주야간보호 1일 8시간 이상~10시간 미만, 평일 20일 이용 시 월 본인부담금 예시(원)입니다. 인지지원등급 본인부담금은 5등급과 동일합니다.</p>
-          <table class="cost">
-            <thead>
-              <tr><th scope="col">등급</th><th scope="col" class="amt">일반<br>15%</th><th scope="col" class="amt">40% 감경<br>9%</th><th scope="col" class="amt">60% 감경<br>6%</th><th scope="col" class="amt">기초<br>면제</th></tr>
-            </thead>
-            <tbody>
-              <tr><td><span class="grade-name">1등급</span><small>1일 69,730원<br>월 한도 2,512,900원<br>평일 20일 기준</small></td><td class="amt num">209,190</td><td class="amt num">125,514</td><td class="amt num">83,676</td><td class="amt num">0</td></tr>
-              <tr><td><span class="grade-name">2등급</span><small>1일 64,590원<br>월 한도 2,331,200원<br>평일 20일 기준</small></td><td class="amt num">193,770</td><td class="amt num">116,262</td><td class="amt num">77,508</td><td class="amt num">0</td></tr>
-              <tr class="hl"><td><span class="grade-name">3등급</span><small>1일 59,640원<br>월 한도 1,528,200원<br>평일 20일 기준</small></td><td class="amt num">178,920</td><td class="amt num">107,352</td><td class="amt num">71,568</td><td class="amt num">0</td></tr>
-              <tr><td><span class="grade-name">4등급</span><small>1일 58,010원<br>월 한도 1,409,700원<br>평일 20일 기준</small></td><td class="amt num">174,030</td><td class="amt num">104,418</td><td class="amt num">69,612</td><td class="amt num">0</td></tr>
-              <tr><td><span class="grade-name">5등급</span><small>1일 56,360원<br>월 한도 1,208,900원<br>평일 20일 기준</small></td><td class="amt num">169,080</td><td class="amt num">101,448</td><td class="amt num">67,632</td><td class="amt num">0</td></tr>
-              <tr><td><span class="grade-name">인지지원등급</span><small>1일 56,360원<br>평일 20일 기준<br>5등급과 동일</small></td><td class="amt num">169,080</td><td class="amt num">101,448</td><td class="amt num">67,632</td><td class="amt num">0</td></tr>
-            </tbody>
-          </table>
-          <div class="rate-box">
-            <h4>읽는 법</h4>
-            <p class="rate-note" style="margin-top:8px">본인부담률은 일반 15%, 소득 수준에 따라 40% 감경 9%·60% 감경 6%이며, 기초생활수급자는 급여비용 본인부담이 면제됩니다. 월 한도액을 넘는 이용분은 전액 본인부담입니다.</p>
-            <p class="rate-note">인지지원등급 월 한도액은 676,320원입니다.</p>
-            <p class="rate-note">식사 1끼 3,000원·간식 500원은 비급여라 감경 대상과 기초생활수급자도 별도로 부담합니다. 점심 1끼와 간식 1회 기준 하루 3,500원, 평일 20일이면 월 70,000원이 더해집니다. 아침 식사도 제공하며, 이용하시면 그만큼 식사비가 더해지니 상담 시 함께 계산해 드립니다.</p>
-          </div>
-        </div>
       </div>
 
       <div class="cost-points">
@@ -1358,7 +1341,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
           <dl class="info-list">
             <div><dt>주소</dt><dd>인천광역시 연수구 학나래로118번길 30, 3층<small>선학동</small></dd></div>
             <div><dt>대중교통</dt><dd>인천 1호선 선학역 4번 출구 도보 2분</dd></div>
-            <div><dt>상담</dt><dd><span class="tel-label">원장 직접 상담</span><a class="tel num" href="tel:010-4702-5438">010-4702-5438</a><small>대표번호 <a class="num" href="tel:032-818-5438">032-818-5438</a></small></dd></div>
+            <div><dt>상담</dt><dd><span class="tel-label">원장 직접 상담</span><a class="tel num" href="tel:010-4702-5438">010-4702-5438</a><span class="rep-line">센터 대표번호<a class="rep-tel num" href="tel:032-818-5438">032-818-5438</a></span></dd></div>
             <div><dt>운영시간</dt><dd>월요일~토요일 <span class="num">07:00–18:00</span><br><small>일요일·공휴일 운영 여부는 전화로 확인해 주세요</small></dd></div>
             <div><dt>송영 지역</dt><dd>연수구 · 남동구 · 미추홀구</dd></div>
           </dl>
@@ -1371,7 +1354,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
           </details>
           <details>
             <summary>비용은 한 달에 얼마나 드나요?</summary>
-            <p>본인부담률은 소득 수준에 따라 다릅니다. 일반은 15%, 경감 대상은 9% 또는 6%이며, 기초생활수급자는 급여비용 본인부담이 없습니다. 비용안내 표에 1등급부터 인지지원등급까지 전 등급 금액을 올려 두었습니다. 예를 들어 3등급 어르신이 하루 8시간 이상~10시간 미만, 평일 20일 주야간보호를 이용하시면 월 본인부담금은 일반 178,920원, 9% 약 107,352원, 6% 약 71,568원, 기초생활수급자 0원입니다. 식사 1끼 3,000원과 간식 500원은 비급여라 어느 경우에도 별도이며, 점심 1끼와 간식 1회 기준으로 월 70,000원이 더해집니다. 아침 식사도 제공하며, 이용하시면 식사비가 더해집니다. 등급과 이용 일수, 본인부담률 해당 여부에 따라 달라지므로 상담 시 계산해 드립니다.</p>
+            <p>본인부담률은 소득 수준에 따라 다릅니다. 일반은 15%, 경감 대상은 9% 또는 6%이며, 기초생활수급자는 급여비용 본인부담이 없습니다. 비용안내에서 등급과 본인부담률, 이용 일수를 선택해 예상 금액을 확인하실 수 있습니다. 예를 들어 3등급 어르신이 하루 8시간 이상~10시간 미만, 평일 20일 주야간보호를 이용하시면 월 본인부담금은 일반 178,920원, 9% 약 107,352원, 6% 약 71,568원, 기초생활수급자 0원입니다. 식사 1끼 3,000원과 간식 500원은 비급여라 어느 경우에도 별도이며, 점심 1끼와 간식 1회 기준으로 월 70,000원이 더해집니다. 아침 식사도 제공하며, 이용하시면 식사비가 더해집니다. 등급과 이용 일수, 본인부담률 해당 여부에 따라 달라지므로 상담 시 계산해 드립니다.</p>
           </details>
           <details>
             <summary>송영(차량 운행)은 어디까지 가능한가요?</summary>
@@ -1401,7 +1384,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
         <div class="cta-contact">
           <small>원장 직접 상담</small>
           <a class="big-tel num" href="tel:010-4702-5438">010-4702-5438</a>
-          <a class="sub-tel" href="tel:032-818-5438">대표번호 <span class="num">032-818-5438</span></a>
+          <a class="sub-tel" href="tel:032-818-5438">센터 대표번호 <span class="num">032-818-5438</span></a>
           <p class="cta-meta">운영시간 월요일~토요일 <span class="num">07:00–18:00</span><br>인천 연수구 학나래로118번길 30, 3층</p>
           <div class="cta-actions">
             <a class="btn btn-white" href="tel:010-4702-5438">원장에게 전화 걸기</a>
@@ -1418,7 +1401,8 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
     <div>
       <p class="fname"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>효나눔노인복지센터</p>
       <p>인천광역시 연수구 학나래로118번길 30, 3층 (선학동)</p>
-      <p>전화 <span class="num">032-818-5438</span></p>
+      <p>원장 직접 상담 <a class="num" href="tel:010-4702-5438" style="font-weight:800;color:var(--ink)">010-4702-5438</a></p>
+      <p>센터 대표번호 <a class="num" href="tel:032-818-5438" style="font-weight:800;color:var(--ink);font-size:17px">032-818-5438</a></p>
       <p class="copy">© <span id="year">2026</span> 효나눔노인복지센터</p>
     </div>
     <nav aria-label="하단 메뉴">
