@@ -241,6 +241,26 @@ figcaption{margin-top:14px;font-size:13.5px;color:var(--faint);display:flex;just
 .story-main h3{font-size:clamp(26px,3vw,34px);line-height:1.42;position:relative;z-index:1}
 .story-main h3 em{font-style:normal;color:var(--peach-deep)}
 .story-main p{margin-top:22px;color:var(--sub);font-size:16.5px;position:relative;z-index:1;max-width:440px}
+.story-main .story-lead{font-size:17.5px;line-height:1.65;color:var(--ink);font-weight:600;max-width:420px}
+.story-points{
+  list-style:none;margin:26px 0 0;padding:0;position:relative;z-index:1;
+  display:grid;grid-template-columns:1fr 1fr;gap:12px;
+}
+.story-points li{
+  background:var(--bg-soft);border:1px solid var(--line);border-radius:16px;
+  padding:16px 18px;line-height:1.45;
+}
+.story-points b{display:block;font-size:16.5px;font-weight:800;letter-spacing:-.02em}
+.story-points li:nth-child(1) b{color:var(--peach-deep)}
+.story-points li:nth-child(2) b{color:var(--sage-deep)}
+.story-points li:nth-child(3) b{color:var(--teal-deep)}
+.story-points li:nth-child(4) b{color:var(--peach-deep)}
+.story-points span{display:block;margin-top:3px;color:var(--sub);font-size:14.5px}
+.story-main .story-foot{
+  margin-top:24px;padding-top:20px;border-top:1px solid var(--line);
+  font-size:15px;font-weight:700;color:var(--sub);max-width:none;
+}
+.story-main .story-foot b{color:var(--ink)}
 .story-side{display:grid;gap:16px}
 .vision{
   background:var(--sage-deep);color:#fff;border-radius:var(--radius);padding:34px 38px;position:relative;overflow:hidden;
@@ -636,7 +656,10 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
   .season-grid{grid-template-columns:minmax(0,1fr)}
   .season-card:first-child .photo-frame{min-height:320px;aspect-ratio:4/3.4}
   .meal-care{padding:30px 26px}
-  .story-main{padding:38px 30px}
+  .story-main{padding:38px 26px}
+  .story-points{gap:10px}
+  .story-points li{padding:14px 15px}
+  .story-points b{font-size:15.5px}
   .tab{padding:12px 24px;font-size:16px}
   .panel{padding:36px 26px}
   .cost-card{padding:34px 26px}
@@ -896,10 +919,14 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
         <div class="story-main">
           <span class="story-tag">주야간보호란?</span>
           <h3>부모님이 혼자 계시는 낮 시간,<br><em>효나눔이 곁에서</em> 함께합니다.</h3>
-          <p>아침에 센터에 오셔서 아침·점심 식사와 건강관리, 인지·신체 프로그램을 받으시고 저녁에는 집으로 돌아가 주무시는 형태입니다. 보호자분은 출근과 생활을 유지하면서 낮 시간 돌봄을 맡기실 수 있습니다.</p>
-          <p>인천 연수구 선학동, 선학역에서 걸어오실 수 있는 거리에서 2019년부터 한자리에서 운영하고 있습니다. 주야간보호와 방문요양, 방문목욕을 함께 운영해 어르신 상태가 바뀌어도 같은 센터에서 이용 형태를 이어갈 수 있고, 등급별 본인부담금은 상담 전에 숫자로 확인하실 수 있도록 공개했습니다.</p>
-          <p>2027년 국민건강보험공단 장기요양기관 평가에서는 최우수 등급을 받았습니다. 돌봄의 질을 공식 평가로 확인하실 수 있는 센터입니다.</p>
-          <p>센터의 원훈은 “사랑하고 섬기며 베풀며 살겠습니다”입니다. 그 마음을 확인하실 수 있도록 가정통신문과 식단표, 프로그램 일정을 블로그에 매달 남기고 있습니다.</p>
+          <p class="story-lead">아침에 센터에 오셔서 낮 시간을 보내시고,<br>저녁에는 집으로 돌아가 주무시는 형태입니다.</p>
+          <ul class="story-points">
+            <li><b>아침·점심 식사</b><span>건강관리까지 함께</span></li>
+            <li><b>인지·신체 프로그램</b><span>낮 시간을 채웁니다</span></li>
+            <li><b>저녁에는 댁으로</b><span>집에서 주무십니다</span></li>
+            <li><b>보호자는 출근 가능</b><span>생활 유지하며 맡기기</span></li>
+          </ul>
+          <p class="story-foot">선학역 <b>4번 출구 도보 2분</b> · 2019년부터 선학동 한자리에서 운영 중입니다.</p>
         </div>
         <div class="story-side">
           <div class="award-box">
@@ -992,7 +1019,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
       <article class="panel" id="panel-day" role="tabpanel" aria-labelledby="tab-day">
         <div>
           <h3>오전 7시부터 오셔서, 저녁에 댁으로 돌아가십니다</h3>
-          <p class="desc">오전 7시부터 등원이 가능해, 출근하시는 보호자분도 출근 전에 모셔다 드리실 수 있습니다. 낮 동안 센터에서 아침·점심 식사와 건강관리, 인지·신체 프로그램을 받으시고 저녁에는 집에서 주무시는 형태입니다.</p>
+          <p class="desc">오전 7시부터 등원 가능해 출근 전에도 모셔다 드릴 수 있고, 저녁에는 집에서 주무십니다.</p>
           <ul class="spec">
             <li><span>송영 차량으로 댁 앞까지 모셔다드립니다. 송영 가능 지역은 연수구·남동구·미추홀구입니다</span></li>
             <li><span>인지활동·신체활동·여가 프로그램 운영</span></li>
@@ -1012,7 +1039,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
       <article class="panel" id="panel-home" role="tabpanel" aria-labelledby="tab-home" hidden>
         <div>
           <h3>요양보호사가 댁으로 방문합니다</h3>
-          <p class="desc">집에서 생활하시면서 식사, 세면, 이동, 가사 등 일상생활의 도움을 받는 형태입니다. 센터 이동이 어렵거나 집에서의 생활을 유지하고 싶은 어르신께 맞습니다.</p>
+          <p class="desc">집에서 생활하시며 일상생활의 도움을 받는 형태입니다.</p>
           <ul class="spec">
             <li><span>식사 도움, 세면·구강 관리 등 신체활동 지원</span></li>
             <li><span>청소·세탁·식사 준비 등 가사활동 지원</span></li>
@@ -1033,7 +1060,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
       <article class="panel" id="panel-bath" role="tabpanel" aria-labelledby="tab-bath" hidden>
         <div>
           <h3>이동식 설비로 댁에서 목욕을 도와드립니다</h3>
-          <p class="desc">이동식 욕조와 온수 설비를 갖추고 방문해 목욕을 돕습니다. 혼자 욕실을 이용하기 어렵거나 목욕 중 낙상이 걱정되는 경우에 이용합니다.</p>
+          <p class="desc">이동식 욕조와 온수 설비를 갖추고 댁으로 방문해 목욕을 돕습니다.</p>
           <ul class="spec">
             <li><span>이동식 욕조와 온수 설비를 가져가 댁에서 목욕</span></li>
             <li><span>목욕 전후 혈압과 컨디션을 확인합니다</span></li>
