@@ -193,30 +193,36 @@ figcaption{margin-top:14px;font-size:13.5px;color:var(--faint);display:flex;just
 .sec-eyebrow{font-size:13.5px;font-weight:800;letter-spacing:.22em;color:var(--faint);margin-bottom:16px}
 .sec-head .lead{margin-top:20px;color:var(--sub);font-size:17.5px}
 .sec-head .lead 
-/* brand values */
-.brand-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;max-width:920px;margin-inline:auto}
-.value{text-align:center}
-.value-shape{
-  width:168px;height:168px;margin:0 auto 26px;border-radius:50% 50% 46% 46% / 58% 58% 42% 42%;
-  display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border:1px solid var(--line);
+/* brand values (compact) */
+#brand{padding:64px 0 72px}
+.brand-head{text-align:center;max-width:640px;margin:0 auto 34px}
+.brand-head h2{font-size:clamp(26px,3.2vw,34px)}
+.brand-head p{margin-top:12px;color:var(--sub);font-size:16px}
+.brand-values{
+  list-style:none;margin:0 auto;padding:0;max-width:920px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
 }
-.value-shape .half{display:flex;align-items:center;justify-content:center}
-.value-shape .glyph{font-size:44px;font-weight:800;color:#fff;letter-spacing:-.04em;white-space:nowrap}
-.value:nth-child(n+2) .glyph{font-size:32px}
-.value-shape .dots{
-  background:#fff;
-  background-image:radial-gradient(circle,var(--dot) 4.5px,transparent 5px);
-  background-size:34px 34px;background-position:center;
+.brand-values li{
+  display:flex;align-items:flex-start;gap:16px;text-align:left;
+  background:var(--bg-soft);border:1px solid var(--line);border-radius:20px;padding:22px 24px;
 }
-.value:nth-child(1) .value-shape .half:first-child{background:var(--peach)}
-.value:nth-child(1){--dot:#f4c39e}
-.value:nth-child(2) .value-shape .half:first-child{background:var(--sage)}
-.value:nth-child(2){--dot:#b9d2b6}
-.value:nth-child(3) .value-shape .half:first-child{background:var(--teal)}
-.value:nth-child(3){--dot:#a9dcd2}
-.value h3{font-size:20px;margin-bottom:10px}
-.value p{color:var(--sub);font-size:15.5px;line-height:1.75}
-.value p b{color:var(--ink)}
+.brand-chip{
+  flex:none;min-width:56px;height:56px;padding:0 10px;border-radius:18px;color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;font-weight:800;letter-spacing:-.03em;white-space:nowrap;
+}
+.brand-values li:nth-child(1) .brand-chip{background:var(--peach)}
+.brand-values li:nth-child(2) .brand-chip{background:var(--sage)}
+.brand-values li:nth-child(3) .brand-chip{background:var(--teal)}
+.brand-values h3{font-size:18px;margin:2px 0 4px}
+.brand-values h3 small{color:var(--faint);font-size:14px;font-weight:700;margin-left:6px}
+.brand-values p{color:var(--sub);font-size:15px;line-height:1.65}
+.brand-motto{
+  max-width:920px;margin:22px auto 0;text-align:center;
+  color:var(--sub);font-size:15.5px;line-height:1.7;
+}
+.brand-motto b{color:var(--ink);font-size:17px}
+.brand-motto .motto-label{color:var(--peach-deep);font-weight:800;margin-right:8px}
 
 /* story / about */
 .story{background:var(--bg-soft)}
@@ -258,13 +264,6 @@ figcaption{margin-top:14px;font-size:13.5px;color:var(--faint);display:flex;just
 .flow-row p{color:var(--sub);font-size:15px;margin-top:2px}
 
 /* open month / seasonal moat */
-.motto{
-  max-width:820px;margin:64px auto 0;text-align:center;padding:38px 28px;
-  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
-}
-.motto small{font-size:13px;font-weight:800;letter-spacing:.18em;color:var(--peach-deep)}
-.motto blockquote{margin:14px 0 10px;font-size:clamp(26px,3.6vw,38px);font-weight:800;line-height:1.45;letter-spacing:-.03em}
-.motto p{color:var(--sub);font-size:15.5px}
 .open-month{background:#fff}
 .ledger{border-top:2px solid var(--ink)}
 .ledger-row{
@@ -585,7 +584,6 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
   .hero-facts{grid-template-columns:1fr 1fr;margin-top:48px}
   .fact:nth-child(odd){border-left:0}
   .fact:nth-child(n+3){border-top:1px solid var(--line)}
-  .brand-grid{gap:36px}
   .ledger-row{grid-template-columns:150px 1fr;gap:26px}
   .ledger-row .when{grid-column:2;text-align:left}
   .open-note{align-items:flex-start;flex-direction:column}
@@ -625,8 +623,12 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
   .hero-cta{flex-direction:column}
   .hero-cta .btn{width:100%;white-space:nowrap}
   .fact{padding:20px 22px}
-  .brand-grid{grid-template-columns:1fr;gap:44px}
-  .motto{padding:32px 6px}
+  #brand{padding:48px 0 56px}
+  .brand-head{margin-bottom:24px}
+  .brand-values{grid-template-columns:1fr;gap:12px}
+  .brand-values li{padding:18px 20px;align-items:center}
+  .brand-chip{min-width:52px;height:52px;font-size:18px}
+  .brand-motto{margin-top:18px;padding:0 4px}
   .ledger-row{grid-template-columns:1fr;gap:10px;padding:26px 2px}
   .ledger-row .when{grid-column:auto}
   .open-note{padding:28px 24px}
@@ -856,40 +858,34 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
   <!-- BRAND -->
   <section id="brand">
     <div class="wrap">
-      <div class="sec-head">
-        <p class="sec-eyebrow">HYONANUM BRAND</p>
-        <h2>효나눔노인복지센터 브랜드</h2>
-        <p class="lead">이름에 담은 세 가지 마음을, 색으로 나눠 담았습니다.</p>
-        <div class="tridash" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="brand-head">
+        <h2>효나눔, 이름에 담은 마음</h2>
+        <p>세 가지 마음을 색으로 나눠 담았습니다.</p>
       </div>
-      <div class="brand-grid">
-        <div class="value">
-          <div class="value-shape" aria-hidden="true">
-            <span class="half"><span class="glyph">효</span></span><span class="half dots"></span>
+      <ul class="brand-values">
+        <li>
+          <span class="brand-chip" aria-hidden="true">효</span>
+          <div>
+            <h3>효<small>따스함</small></h3>
+            <p>부모님을 향한 마음 그대로, 낮 시간을 따뜻하게 채웁니다.</p>
           </div>
-          <h3>효</h3>
-          <p>색의 의미 : <b>따스함</b><br>부모님을 향한 마음 그대로,<br>낮 시간을 따뜻하게 채웁니다.</p>
-        </div>
-        <div class="value">
-          <div class="value-shape" aria-hidden="true">
-            <span class="half"><span class="glyph">나눔</span></span><span class="half dots"></span>
+        </li>
+        <li>
+          <span class="brand-chip" aria-hidden="true">나눔</span>
+          <div>
+            <h3>나눔<small>안정</small></h3>
+            <p>돌봄의 부담을 가족과 나눠 매일이 편안해지도록 돕습니다.</p>
           </div>
-          <h3>나눔</h3>
-          <p>색의 의미 : <b>안정</b><br>돌봄의 부담을 가족과 나눠<br>매일이 편안해지도록 돕습니다.</p>
-        </div>
-        <div class="value">
-          <div class="value-shape" aria-hidden="true">
-            <span class="half"><span class="glyph">가족</span></span><span class="half dots"></span>
+        </li>
+        <li>
+          <span class="brand-chip" aria-hidden="true">가족</span>
+          <div>
+            <h3>가족<small>넉넉함</small></h3>
+            <p>어르신과 보호자 모두에게 가족 같은 센터가 되겠습니다.</p>
           </div>
-          <h3>가족</h3>
-          <p>색의 의미 : <b>넉넉함</b><br>어르신과 보호자 모두에게<br>가족 같은 센터가 되겠습니다.</p>
-        </div>
-      </div>
-      <div class="motto">
-        <small>효나눔의 원훈</small>
-        <blockquote>“사랑하고 섬기며<br>베풀며 살겠습니다”</blockquote>
-        <p>말로만 남기지 않도록, 센터의 한 달을 매달 기록해 공개합니다.</p>
-      </div>
+        </li>
+      </ul>
+      <p class="brand-motto"><span class="motto-label">원훈</span><b>“사랑하고 섬기며 베풀며 살겠습니다”</b><br>말로만 남기지 않도록, 센터의 한 달을 매달 기록해 공개합니다.</p>
     </div>
   </section>
 
@@ -900,7 +896,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
         <div class="story-main">
           <span class="story-tag">주야간보호란?</span>
           <h3>부모님이 혼자 계시는 낮 시간,<br><em>효나눔이 곁에서</em> 함께합니다.</h3>
-          <p>아침에 센터에 오셔서 식사와 건강관리, 인지·신체 프로그램을 받으시고 저녁에는 집으로 돌아가 주무시는 형태입니다. 보호자분은 출근과 생활을 유지하면서 낮 시간 돌봄을 맡기실 수 있습니다.</p>
+          <p>아침에 센터에 오셔서 아침·점심 식사와 건강관리, 인지·신체 프로그램을 받으시고 저녁에는 집으로 돌아가 주무시는 형태입니다. 보호자분은 출근과 생활을 유지하면서 낮 시간 돌봄을 맡기실 수 있습니다.</p>
           <p>인천 연수구 선학동, 선학역에서 걸어오실 수 있는 거리에서 2019년부터 한자리에서 운영하고 있습니다. 주야간보호와 방문요양, 방문목욕을 함께 운영해 어르신 상태가 바뀌어도 같은 센터에서 이용 형태를 이어갈 수 있고, 등급별 본인부담금은 상담 전에 숫자로 확인하실 수 있도록 공개했습니다.</p>
           <p>2027년 국민건강보험공단 장기요양기관 평가에서는 최우수 등급을 받았습니다. 돌봄의 질을 공식 평가로 확인하실 수 있는 센터입니다.</p>
           <p>센터의 원훈은 “사랑하고 섬기며 베풀며 살겠습니다”입니다. 그 마음을 확인하실 수 있도록 가정통신문과 식단표, 프로그램 일정을 블로그에 매달 남기고 있습니다.</p>
@@ -1043,7 +1039,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
       <div class="meal-care">
         <h3>외부 업체 도시락이 아니라,<br>센터 주방에서 직접 만듭니다</h3>
         <div>
-          <p>효나눔의 급식은 외부 업체에 맡기지 않고 센터에서 직접 조리합니다. 갓 만든 따뜻한 식사를 차려 드리니, 어르신들께서 맛있게 드십니다. 초복 삼계탕처럼 계절에 맞는 음식도 센터 주방에서 직접 끓여 드립니다.</p>
+          <p>효나눔의 급식은 외부 업체에 맡기지 않고 센터에서 직접 조리합니다. <b>아침 식사도 차려 드리니</b>, 일찍 등원하시는 어르신도 든든하게 하루를 시작하실 수 있습니다. 갓 만든 따뜻한 식사를 차려 드리니 어르신들께서 맛있게 드시고, 초복 삼계탕처럼 계절에 맞는 음식도 센터 주방에서 직접 끓여 드립니다.</p>
           <p>영양사가 짠 식단을 바탕으로, 치아 상태에 따라 드시기 편한 형태로 맞춰 드립니다. 매달 공개하는 식단표에서 실제 메뉴를 먼저 확인하실 수 있습니다.</p>
         </div>
       </div>
@@ -1069,11 +1065,11 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
       <article class="panel" id="panel-day" role="tabpanel" aria-labelledby="tab-day">
         <div>
           <h3>오전 7시부터 오셔서, 저녁에 댁으로 돌아가십니다</h3>
-          <p class="desc">오전 7시부터 등원이 가능해, 출근하시는 보호자분도 출근 전에 모셔다 드리실 수 있습니다. 낮 동안 센터에서 식사와 건강관리, 인지·신체 프로그램을 받으시고 저녁에는 집에서 주무시는 형태입니다.</p>
+          <p class="desc">오전 7시부터 등원이 가능해, 출근하시는 보호자분도 출근 전에 모셔다 드리실 수 있습니다. 낮 동안 센터에서 아침·점심 식사와 건강관리, 인지·신체 프로그램을 받으시고 저녁에는 집에서 주무시는 형태입니다.</p>
           <ul class="spec">
             <li><span>송영 차량으로 댁 앞까지 모셔다드립니다. 송영 가능 지역은 연수구·남동구·미추홀구입니다</span></li>
             <li><span>인지활동·신체활동·여가 프로그램 운영</span></li>
-            <li><span>센터 주방에서 직접 조리한 점심 식사와 간식 제공. 식사 1끼 3,000원, 간식 500원(비급여)</span></li>
+            <li><span>센터 주방에서 직접 조리한 아침·점심 식사와 간식 제공. 식사 1끼 3,000원, 간식 500원(비급여)이며, 아침 식사 이용 여부는 상담 시 안내해 드립니다</span></li>
           </ul>
         </div>
         <aside class="panel-side">
@@ -1139,7 +1135,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
         <div class="tridash" aria-hidden="true"><i></i><i></i><i></i></div>
       </div>
       <div class="schedule">
-        <div class="s-row"><time class="num">07:00</time><div><h3>등원 시작</h3><p>오전 7시부터 등원 가능합니다. 송영 차량으로 모셔오거나 보호자분과 함께 오십니다. 송영 가능 지역은 연수구·남동구·미추홀구입니다.</p></div></div>
+        <div class="s-row"><time class="num">07:00</time><div><h3>등원 시작과 아침 식사</h3><p>오전 7시부터 등원 가능합니다. 일찍 오시는 어르신께는 아침 식사도 차려 드립니다. 송영 차량으로 모셔오거나 보호자분과 함께 오시며, 송영 가능 지역은 연수구·남동구·미추홀구입니다.</p></div></div>
         <div class="s-row"><time class="num">09:30</time><div><h3>건강 체크와 체조</h3><p>혈압과 컨디션을 확인하고 가벼운 체조를 합니다.</p></div></div>
         <div class="s-row"><time class="num">10:30</time><div><h3>인지·미술·음악 프로그램</h3><p>기억력과 집중력을 쓰는 인지활동과 미술, 음악 프로그램이 요일별로 이어집니다.</p></div></div>
         <div class="s-row"><time class="num">12:00</time><div><h3>점심 식사</h3><p>외부 업체 도시락이 아니라 센터 주방에서 직접 조리한 식사를, 식당에서 다른 어르신들과 함께 드십니다.</p></div></div>
@@ -1182,7 +1178,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
             <button type="button" class="rate-btn" data-rate="0" data-rate-label="기초생활수급자 0%" aria-pressed="false"><small>기초생활수급자</small><b class="num">0%</b></button>
           </div>
           <p class="amount"><span id="costAmount" class="num">178,920</span><small> 원 / 월</small></p>
-          <p class="basis">2026년 기준 · 장기요양 <span id="costGradeLabel">3등급</span> · 하루 8시간 이상~10시간 미만 · <span id="costDaysLabel">평일 20일</span> 이용 · <span id="costRateLabel">일반 15%</span><br>식사·간식비는 비급여로 별도입니다: 점심 1끼(3,000원)+간식 1회(500원) 기준 월 <span id="mealAmount" class="num">70,000</span>원, 합계 월 <span id="totalAmount" class="num">248,920</span>원</p>
+          <p class="basis">2026년 기준 · 장기요양 <span id="costGradeLabel">3등급</span> · 하루 8시간 이상~10시간 미만 · <span id="costDaysLabel">평일 20일</span> 이용 · <span id="costRateLabel">일반 15%</span><br>식사·간식비는 비급여로 별도입니다: 아래 계산은 점심 1끼(3,000원)+간식 1회(500원) 기준이며, 아침 식사를 이용하시면 식사비가 더해집니다. 아침 식사 이용 여부는 상담 시 안내해 드립니다. 점심·간식 기준 월 <span id="mealAmount" class="num">70,000</span>원, 합계 월 <span id="totalAmount" class="num">248,920</span>원</p>
           <div class="slider-box">
             <label for="daysRange">한 달 이용 일수 <output id="daysOut" for="daysRange">20일</output></label>
             <input type="range" id="daysRange" min="5" max="26" step="1" value="20" aria-describedby="costNote" />
@@ -1211,7 +1207,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
             <h4>읽는 법</h4>
             <p class="rate-note" style="margin-top:8px">본인부담률은 일반 15%, 소득 수준에 따라 40% 감경 9%·60% 감경 6%이며, 기초생활수급자는 급여비용 본인부담이 면제됩니다. 월 한도액을 넘는 이용분은 전액 본인부담입니다.</p>
             <p class="rate-note">인지지원등급 월 한도액은 676,320원입니다.</p>
-            <p class="rate-note">식사 1끼 3,000원·간식 500원은 비급여라 감경 대상과 기초생활수급자도 별도로 부담합니다. 점심 1끼와 간식 1회 기준 하루 3,500원, 평일 20일이면 월 70,000원이 더해집니다.</p>
+            <p class="rate-note">식사 1끼 3,000원·간식 500원은 비급여라 감경 대상과 기초생활수급자도 별도로 부담합니다. 점심 1끼와 간식 1회 기준 하루 3,500원, 평일 20일이면 월 70,000원이 더해집니다. 아침 식사도 제공하며, 이용하시면 그만큼 식사비가 더해지니 상담 시 함께 계산해 드립니다.</p>
           </div>
         </div>
       </div>
@@ -1225,7 +1221,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
         <div class="point">
           <span class="p-tag">비급여</span>
           <h3>비급여 항목은 계약 전에 안내합니다</h3>
-          <p>식사 1끼 3,000원, 간식 500원입니다. 비급여라 경감 대상과 기초생활수급자도 별도로 부담하며, 항목과 금액은 계약 전에 서면으로 안내드립니다.</p>
+          <p>아침·점심 식사와 간식을 제공합니다. 식사 1끼 3,000원, 간식 500원이며 비급여라 경감 대상과 기초생활수급자도 별도로 부담합니다. 아침 식사 이용 여부를 포함한 항목과 금액은 계약 전에 서면으로 안내드립니다.</p>
         </div>
         <div class="point">
           <span class="p-tag">등급이 없는 경우</span>
@@ -1416,7 +1412,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
           </details>
           <details>
             <summary>비용은 한 달에 얼마나 드나요?</summary>
-            <p>본인부담률은 소득 수준에 따라 다릅니다. 일반은 15%, 경감 대상은 9% 또는 6%이며, 기초생활수급자는 급여비용 본인부담이 없습니다. 비용안내 표에 1등급부터 인지지원등급까지 전 등급 금액을 올려 두었습니다. 예를 들어 3등급 어르신이 하루 8시간 이상~10시간 미만, 평일 20일 주야간보호를 이용하시면 월 본인부담금은 일반 178,920원, 9% 약 107,352원, 6% 약 71,568원, 기초생활수급자 0원입니다. 식사 1끼 3,000원과 간식 500원은 비급여라 어느 경우에도 별도이며, 점심 1끼와 간식 1회 기준으로 월 70,000원이 더해집니다. 등급과 이용 일수, 본인부담률 해당 여부에 따라 달라지므로 상담 시 계산해 드립니다.</p>
+            <p>본인부담률은 소득 수준에 따라 다릅니다. 일반은 15%, 경감 대상은 9% 또는 6%이며, 기초생활수급자는 급여비용 본인부담이 없습니다. 비용안내 표에 1등급부터 인지지원등급까지 전 등급 금액을 올려 두었습니다. 예를 들어 3등급 어르신이 하루 8시간 이상~10시간 미만, 평일 20일 주야간보호를 이용하시면 월 본인부담금은 일반 178,920원, 9% 약 107,352원, 6% 약 71,568원, 기초생활수급자 0원입니다. 식사 1끼 3,000원과 간식 500원은 비급여라 어느 경우에도 별도이며, 점심 1끼와 간식 1회 기준으로 월 70,000원이 더해집니다. 아침 식사도 제공하며, 이용하시면 식사비가 더해집니다. 등급과 이용 일수, 본인부담률 해당 여부에 따라 달라지므로 상담 시 계산해 드립니다.</p>
           </details>
           <details>
             <summary>송영(차량 운행)은 어디까지 가능한가요?</summary>
