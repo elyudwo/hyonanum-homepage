@@ -526,7 +526,8 @@ table.cost td small{display:block;color:var(--faint);font-size:13.5px;font-weigh
 .info-list > div:nth-child(even) dt{color:var(--sage-deep)}
 .info-list dd{margin:0;font-size:16.5px;font-weight:600}
 .info-list dd small{display:block;color:var(--sub);font-size:14.5px;margin-top:3px;font-weight:500}
-.info-list .tel{font-weight:800;font-size:20px;color:var(--sage-deep)}
+.info-list .tel-label{display:block;font-size:13.5px;font-weight:800;color:var(--peach-deep);margin-bottom:2px}
+.info-list .tel{font-weight:800;font-size:23px;color:var(--sage-deep);letter-spacing:-.01em}
 .info-list dd small a{font-weight:800;color:var(--sage-deep);font-size:16px}
 .faq{display:grid;gap:14px}
 .faq details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:0 28px}
@@ -557,7 +558,7 @@ table.cost td small{display:block;color:var(--faint);font-size:13.5px;font-weigh
 .cta-contact{position:relative;z-index:1}
 .cta-contact small{display:block;font-size:13px;letter-spacing:.14em;color:#cfe3cc;font-weight:800;margin-bottom:10px}
 .cta-contact .big-tel{font-size:clamp(36px,4.6vw,52px);font-weight:800;color:#fff;letter-spacing:-.02em;line-height:1.2;display:inline-block}
-.cta-contact .director-tel{display:block;margin-top:12px;color:#fff;font-size:20px;font-weight:800}
+.cta-contact .sub-tel{display:block;margin-top:14px;color:#dcebda;font-size:16.5px;font-weight:700}
 .cta-contact .cta-meta{margin-top:16px;color:#dcebda;font-size:15px}
 .cta-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .btn-white{background:#fff;color:var(--sage-deep)}
@@ -641,7 +642,8 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
   .wordmark b{font-size:16.5px;white-space:nowrap}
   .mark{height:30px}
   .mark i{width:7px}
-  .nav-phone{padding:9px 14px;font-size:14px;white-space:nowrap}
+  .nav-phone{padding:9px 16px;font-size:14.5px;white-space:nowrap}
+  .nav-phone .num{display:none}
   .hero-pill{font-size:13.5px;padding:8px 16px}
   .hero-cta{flex-direction:column}
   .hero-cta .btn{width:100%;white-space:nowrap}
@@ -806,7 +808,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
       <a href="#facility">시설안내</a>
       <a href="#visit">오시는 길</a>
     </nav>
-    <a class="nav-phone" href="tel:032-818-5438">상담 <span class="num">032-818-5438</span></a>
+    <a class="nav-phone" href="tel:010-4702-5438">원장 직접 상담 <span class="num">010-4702-5438</span></a>
   </div>
 </header>
 
@@ -824,7 +826,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
           <h1>낮에는 <span class="c-peach">활기차게</span>,<br>저녁에는 집에서 <span class="c-sage">편안하게.</span></h1>
           <p class="hero-sub">효나눔노인복지센터는 선학역 도보권에서 주야간보호와 방문요양, 방문목욕을 함께 운영합니다. 가정통신문과 식단표, 프로그램 일정을 매달 공개하니, 맡기기 전에 맡긴 뒤의 한 달을 먼저 보실 수 있습니다.</p>
           <div class="hero-cta">
-            <a class="btn btn-peach" href="tel:032-818-5438">전화 상담 <span class="num">032-818-5438</span></a>
+            <a class="btn btn-peach" href="tel:010-4702-5438">원장 직접 상담 <span class="num">010-4702-5438</span></a>
             <a class="btn btn-line" href="#cost">비용 먼저 보기</a>
           </div>
         </div>
@@ -1356,7 +1358,7 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
           <dl class="info-list">
             <div><dt>주소</dt><dd>인천광역시 연수구 학나래로118번길 30, 3층<small>선학동</small></dd></div>
             <div><dt>대중교통</dt><dd>인천 1호선 선학역 4번 출구 도보 2분</dd></div>
-            <div><dt>전화</dt><dd><a class="tel num" href="tel:032-818-5438">032-818-5438</a><small>원장 직접 상담 <a class="num" href="tel:010-4702-5438">010-4702-5438</a></small></dd></div>
+            <div><dt>상담</dt><dd><span class="tel-label">원장 직접 상담</span><a class="tel num" href="tel:010-4702-5438">010-4702-5438</a><small>대표번호 <a class="num" href="tel:032-818-5438">032-818-5438</a></small></dd></div>
             <div><dt>운영시간</dt><dd>월요일~토요일 <span class="num">07:00–18:00</span><br><small>일요일·공휴일 운영 여부는 전화로 확인해 주세요</small></dd></div>
             <div><dt>송영 지역</dt><dd>연수구 · 남동구 · 미추홀구</dd></div>
           </dl>
@@ -1397,12 +1399,12 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
           <p class="cta-sub">블로그에서 센터의 한 달을 먼저 보신 뒤, 어르신 상태와 거주 지역을 알려주세요. 이용 가능한 서비스와 예상 비용을 계산해 알려드립니다.</p>
         </div>
         <div class="cta-contact">
-          <small>상담 전화</small>
-          <a class="big-tel num" href="tel:032-818-5438">032-818-5438</a>
-          <a class="director-tel" href="tel:010-4702-5438">원장 직접 상담 <span class="num">010-4702-5438</span></a>
+          <small>원장 직접 상담</small>
+          <a class="big-tel num" href="tel:010-4702-5438">010-4702-5438</a>
+          <a class="sub-tel" href="tel:032-818-5438">대표번호 <span class="num">032-818-5438</span></a>
           <p class="cta-meta">운영시간 월요일~토요일 <span class="num">07:00–18:00</span><br>인천 연수구 학나래로118번길 30, 3층</p>
           <div class="cta-actions">
-            <a class="btn btn-white" href="tel:032-818-5438">전화 걸기</a>
+            <a class="btn btn-white" href="tel:010-4702-5438">원장에게 전화 걸기</a>
             <a class="btn btn-outline-w" href="#visit">오시는 길</a>
           </div>
         </div>
@@ -1431,14 +1433,14 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
 </footer>
 
 <div class="quickrail" aria-label="빠른 메뉴">
-  <a href="tel:032-818-5438"><b>전화</b>상담</a>
+  <a href="tel:010-4702-5438"><b>원장</b>직접 상담</a>
   <a href="#cost"><b>비용</b>안내</a>
   <a href="#visit"><b>길찾기</b>오시는 길</a>
 </div>
 
 <div class="callbar">
   <a class="btn btn-line" href="#cost">비용 보기</a>
-  <a class="btn btn-peach" href="tel:032-818-5438">전화 상담</a>
+  <a class="btn btn-peach" href="tel:010-4702-5438">원장 직접 상담</a>
 </div>
 
 <script>
