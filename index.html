@@ -398,6 +398,32 @@ figcaption{margin-top:14px;font-size:13.5px;color:var(--faint);display:flex;just
 .cost-card .amount{font-size:clamp(46px,5.4vw,64px);font-weight:800;line-height:1.2;margin-top:12px;letter-spacing:-.03em}
 .cost-card .amount small{font-size:.36em;font-weight:700;color:var(--sub)}
 .cost-card .basis{color:var(--sub);margin-top:14px;font-size:15.5px}
+.basis-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.basis-chip{
+  background:#fff;border:1px solid #d9e6da;border-radius:99px;
+  padding:6px 14px;font-size:14px;font-weight:700;color:var(--sub);line-height:1.45;
+}
+.basis-chip b{color:var(--ink);font-weight:800}
+.cost-summary{margin-top:22px;border-top:1px solid #d9e6da}
+.cost-summary .row{
+  display:flex;justify-content:space-between;align-items:baseline;gap:18px;
+  padding:14px 2px;border-bottom:1px solid #d9e6da;
+}
+.cost-summary .row .k{font-weight:800;font-size:16px}
+.cost-summary .row .k small{display:block;color:var(--sub);font-size:13.5px;font-weight:600;margin-top:2px;line-height:1.55}
+.cost-summary .row .v{font-weight:800;font-size:17px;white-space:nowrap;text-align:right}
+.cost-summary .row .v small{color:var(--sub);font-size:13.5px;font-weight:600}
+.cost-summary .row.total{border-bottom:0;padding-bottom:2px}
+.cost-summary .row.total .k{font-size:17px}
+.cost-summary .row.total .v{font-size:26px;color:var(--sage-deep);letter-spacing:-.02em}
+.cost-summary .row.total .v small{font-size:15px;color:var(--sub)}
+.cost-summary .meal-note{color:var(--sub);font-size:14px;line-height:1.65;padding:2px 2px 0}
+@media (max-width:640px){
+  .basis-chip{font-size:13.5px;padding:5px 12px}
+  .cost-summary .row{gap:12px}
+  .cost-summary .row .v{font-size:15.5px}
+  .cost-summary .row.total .v{font-size:24px}
+}
 .slider-box{margin-top:40px;background:#fff;border-radius:20px;padding:28px}
 .slider-box label{display:flex;justify-content:space-between;font-weight:800;font-size:16px;margin-bottom:8px}
 .slider-box output{color:var(--peach-deep);font-weight:800}
@@ -1150,7 +1176,28 @@ footer .copy{margin-top:22px;color:var(--faint);font-size:13.5px}
             <button type="button" class="rate-btn" data-rate="0" data-rate-label="기초생활수급자 0%" aria-pressed="false"><small>기초생활수급자</small><b class="num">0%</b></button>
           </div>
           <p class="amount"><span id="costAmount" class="num">178,920</span><small> 원 / 월</small></p>
-          <p class="basis">2026년 기준 · 장기요양 <span id="costGradeLabel">3등급</span> · 하루 8시간 이상~10시간 미만 · <span id="costDaysLabel">평일 20일</span> 이용 · <span id="costRateLabel">일반 15%</span><br>식사·간식비는 비급여로 별도입니다: 아래 계산은 점심 1끼(3,000원)+간식 1회(500원) 기준이며, 점심은 기본으로 제공되며, 아침·저녁 식사는 희망하시는 분만 이용하시고 이용 시 식사비가 더해집니다. 점심·간식 기준 월 <span id="mealAmount" class="num">70,000</span>원, 합계 월 <span id="totalAmount" class="num">248,920</span>원</p>
+          <div class="basis-chips" aria-label="계산 기준">
+            <span class="basis-chip"><b>2026년</b> 기준</span>
+            <span class="basis-chip">장기요양 <b id="costGradeLabel">3등급</b></span>
+            <span class="basis-chip">하루 <b>8시간 이상~10시간 미만</b></span>
+            <span class="basis-chip"><b id="costDaysLabel">평일 20일</b> 이용</span>
+            <span class="basis-chip"><b id="costRateLabel">일반 15%</b></span>
+          </div>
+          <div class="cost-summary">
+            <div class="row">
+              <span class="k">식사·간식비<small>비급여로 별도 부담</small></span>
+              <span class="v">점심 <span class="num">3,000</span>원 <small>+</small> 간식 <span class="num">500</span>원</span>
+            </div>
+            <p class="meal-note">점심은 기본 제공 · 아침·저녁 식사는 희망하시는 분만 이용 (이용 시 식사비 추가)</p>
+            <div class="row">
+              <span class="k">점심·간식</span>
+              <span class="v"><small>월</small> <span id="mealAmount" class="num">70,000</span>원</span>
+            </div>
+            <div class="row total">
+              <span class="k">합계</span>
+              <span class="v"><small>월</small> <span id="totalAmount" class="num">248,920</span><small>원</small></span>
+            </div>
+          </div>
           <div class="slider-box">
             <label for="daysRange">한 달 이용 일수 <output id="daysOut" for="daysRange">20일</output></label>
             <input type="range" id="daysRange" min="5" max="26" step="1" value="20" aria-describedby="costNote" />
